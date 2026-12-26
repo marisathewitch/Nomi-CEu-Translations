@@ -3486,9 +3486,6 @@ nomifactory.quest.expert.db.404.desc=Vous pouvez simplement automatiser la plupa
 nomifactory.quest.expert.db.405.title=Calculatrice de Fabrication
 nomifactory.quest.expert.db.405.desc=Ce modpack à la §aCalculatrice de Fabrication§r. Elle est compliquée à prendre en main, mais une fois que vous comprenez son fonctionnement, elle sera votre compagnon pour calculer le coût des recettes.%n%nFabriquez en une et cliquez sur le bouton livré dans le coin haut gauche pour une brève explication de son fonctionnement.%n%n§2Le Terminal de GTCEu à aussi un équivalent à la Calculatrice de Fabrication, que vous pouvez aussi utiliser si vous préférez.§r
 
-# db 406 of mode expert
-
-
 
 # db 407 of mode expert
 nomifactory.quest.expert.db.407.title=Projecteur de Microvers Moyen
