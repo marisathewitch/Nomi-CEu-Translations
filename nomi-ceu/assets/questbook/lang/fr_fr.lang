@@ -3040,10 +3040,6 @@ nomifactory.quest.expert.db.233.title=§2Explorez Actually Additions§r
 nomifactory.quest.expert.db.233.desc=Il y a beaucoup de contenu intéressant avec §bActually Additions§r, et même si ce n'est pas strictement requis pour la progression, vous devriez quand-même regarder ce que le mod offre et construire ce qui vous intéresse.%n%n§2La Perceuse est surpassée par celle de GregTech, mais c'est quand même une option, car la Perceuse d'Actually Additions n'a pas et ne perd pas de durabilité. La Foreuse Verticales à été complètement enlevée, car elle est remplacée par les mineurs en un seul block de GregTech, et les Usines de Forage de Minerais en multiblock.%n%nLes §3Faces Spectrales§r, les §3Poseurs/Casseurs Automatiques§r, les §3Usines à Lave§r et bien d'autres choses peuvent être utilisées pour raffiner vos techniques d'automatisation.
 
 
-# db 235 of mode expert
-
-
-
 # db 236 of mode expert
 nomifactory.quest.expert.db.236.title=§2Transistor§r
 nomifactory.quest.expert.db.236.desc=Les §6Transistors§r sont des semi-conducteurs qui peuvent augmenter ou commuter les signaux électriques et l'énergie. C'est probablement l'une des inventions les plus importantes du 20ième siècle.%n%nVous allez les utiliser comme composants pour de meilleurs circuits. Ils sont un peut chers, demandant §2du PE, des Plaques de Silicium et du Fil d'Etain Fin.§r
