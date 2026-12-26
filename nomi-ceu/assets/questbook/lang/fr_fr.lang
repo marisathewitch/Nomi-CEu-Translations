@@ -2781,9 +2781,6 @@ nomifactory.quest.expert.db.144.desc=Centrifuger des §6Terrez Rares§r vous don
 nomifactory.quest.expert.db.145.title=Pistons LV
 nomifactory.quest.expert.db.145.desc=Un piston est un moteur spécialisé, qui est demandé pour faire certaines machines.%n%nL'un des composants les plus complexes, car il est fabriqué à partir d'un moteur.
 
-# db 146 of mode expert
-
-
 
 # db 147 of mode expert
 nomifactory.quest.expert.db.147.title=§2Polariseur§r
