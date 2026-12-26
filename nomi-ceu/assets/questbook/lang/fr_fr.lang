@@ -3499,9 +3499,6 @@ nomifactory.quest.expert.db.408.desc=§bPackagedAuto§r est un addon pour §bApp
 nomifactory.quest.expert.db.411.title=§2Grand Projecteur de Microvers§r
 nomifactory.quest.expert.db.411.desc=Le §3Grand Projecteur de Microvers§r est un projecteur plus puissant requis pour envoyer les §6Micros Mineurs du Tier Sept au Tier Dix§r dans des microvers.%n%nLes missions du Tier Sept opéreront avec un §evoltage LuV§r, mais un plus grand voltage sera requis pour le futures missions. Comme pour le projecteur d'avant, cette structure supporte l'overclocking et la position des bus et trappes peut être échangée avec n'importe que §6Boitier de Projecteur de Microvers§r.%n%n§6Shift clique droit sur le contrôleur pour activer l'aperçu dans le monde.
 
-# db 413 of mode expert
-
-
 
 # db 415 of mode expert
 nomifactory.quest.expert.db.415.title=Aimant Fluxé
