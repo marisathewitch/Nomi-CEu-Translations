@@ -2414,10 +2414,6 @@ nomifactory.quest.expert.db.2.title=Machine de mise en conserve et autres objets
 nomifactory.quest.expert.db.2.desc=Note : cette quête accepte soit une machine LV soit une machine MV de mise en conserve.%n%nLes §aBatteries LV§r étaient très simples a fabriquer, mais des batteries plus efficaces seront plus compliquées a crafter, on va poser les bases maintenant.%n%nMettez votre §3Centrifuge§r au travail pour l'§6Antimoine§r dont vous allez avoir besoin, qui arrive en minuscules piles du traitement du §6Minerais de Tetrahedrite§r et du §6Minerais de Stibine§r.
 
 
-# db 5 of mode expert
-
-
-
 # db 6 of mode expert
 nomifactory.quest.expert.db.6.title=§2Plus de Matériaux
 nomifactory.quest.expert.db.6.desc=Avant de Continuer, vous allez devoir obtenir de nouveaux matériaux.%n%nLa §6Redstone§r est trouvée profondément, dans de grandes veines avec du §6Cinnabar§r et du §6Ruby§r.%n%nLe §6cuivre§r à 2 principales sources. Les veines de §6Tétraédrite§r, qui apparaissent plus haut tandis que les veines de §6Chalcopyrite§r apparaissent plus profondément, avec une petite quantité de §6Fer§r. Vous pouvez aussi trouver de la §6Malachite§r dans les veines de Fer, c'est une autre forme de minerai de cuivre.%n%n§6L'Etain§r est trouvé essentiellement au niveau du sol. La §6Cassitérite§ est un autre type de minerai d'étain, et ils sont toujours trouvés ensembles. Si vous ne pouvez pas trouver de veine d'étain, il y a une petite quantité d'étain dans les veines §6d'Aluminium§r et de §6Gemme de Sel§r, ce qui peut être assez pour tenir jusqu'à ce que vous trouviez une vrai veine d'étain.%n%nLe §6Charbon§r est trouvé a une profondeur relativement grande. Le §6Charon de Lignite est §2supprimé.%n%n§6L'Or§r est trouvé dans les veines de §6Magnétite§r, proche de la surface.
