@@ -3285,9 +3285,6 @@ nomifactory.quest.expert.db.325.desc=Avec un §3Réacteur à Fusion§r, vous pou
 nomifactory.quest.expert.db.327.title=§2Cellules Souches§r
 nomifactory.quest.expert.db.327.desc=Ignorez les manifestants à l'extérieur de votre base.%n%nChaque fabrication dans un §3Réacteur Chimique LuV§r prends 5 minutes, c'est donc une bonne idée d'avoir plus d'une machine qui fait cette recette. Au moins vous en obtiendrez §2128 en une seule fabrication.§r
 
-# db 328 of mode expert
-
-
 
 # db 329 of mode expert
 nomifactory.quest.expert.db.329.title=Injecteurs de Fusion Wyvern
