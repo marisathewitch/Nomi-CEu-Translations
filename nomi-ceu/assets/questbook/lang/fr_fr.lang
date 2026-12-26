@@ -3164,9 +3164,6 @@ nomifactory.quest.expert.db.282.desc=Le Fluix est initialement fabriqué dans le
 nomifactory.quest.expert.db.283.title=§2Machine d'Assemblage de Circuit LuV§r
 nomifactory.quest.expert.db.283.desc=Avec vos boitiers de machines en §2Lumium-Palladium Rhodié§r, une Machine d'Assemblage construite, et des §6Cadres Principaux de Processeurs Quantiques§r d'obtenus, vous pouvez finalement fabriquer une §3Machine d'Assemblage de Circuit§r LuV.%n%nCe tier de Machine d'Assemblage débloque les §6Circuits Cristallins§r, et supporte aussi les recettes allant jusqu'à 32768 EU/t. Elle peut aussi optionnellement overclocker les recettes qui consomment jusqu'à 8192 EU/t pour une meilleur vitesse au prix d'une consommation d'énergie augmentée.
 
-# db 285 of mode expert
-
-
 
 # db 286 of mode expert
 
