@@ -2931,9 +2931,6 @@ nomifactory.quest.expert.db.198.desc=Maintenant que vous avez débloqué l'§3Ac
 nomifactory.quest.expert.db.199.title=Cuprate d'Yttrium et de Baryum
 nomifactory.quest.expert.db.199.desc=Le §6Cuprate d'Yttrium et de Baryum§r (plus précisément, Oxyde d'Yttriem Baruym Cuivre, ou YBCO) est, avec d'autres matériaux, un super conducteur à haut température.%n%nIl est utilisé dans les plaques de §bNuclearCraft§r, et va devenir un matériaux de câble important pour les plus haut tiers de composants de §bGregTech§r.
 
-# db 201 of mode expert
-
-
 
 # db 202 of mode expert
 nomifactory.quest.expert.db.202.title=Programme Apollo
