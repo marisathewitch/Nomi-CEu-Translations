@@ -2865,9 +2865,6 @@ nomifactory.quest.expert.db.177.desc=Ne laissez pas l'Agence de Protection de l'
 nomifactory.quest.expert.db.178.title=Tétranitrométhane
 nomifactory.quest.expert.db.178.desc=Voici l'additif qui va amener votre diesel au niveau supérieur.%n%nMélangez de l'§9Acide Nitrique§r et de l'§9Ethénon§r dans un §3Réacteur Chimique§r pour produire du §9Tétranitrométhane§r.%n%nA l'aide d'un nouveau procédé, vous pouvez aussi mélanger de l'§9Acide Nitrique§r et de l'§9Acétate de méthyle§r dans un §3Réacteur Chimique§r.
 
-# db 179 of mode expert
-
-
 
 # db 180 of mode expert
 nomifactory.quest.expert.db.180.title=Ethénone
