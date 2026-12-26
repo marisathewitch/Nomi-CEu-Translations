@@ -1,9 +1,5 @@
 
 
-# Espaces laissés pour que les lignes correspondent avec en_us.lang
-
-
-
 # line 0 of mode normal
 nomifactory.quest.normal.line.0.title=Le Commencement
 nomifactory.quest.normal.line.0.desc=Niveaux §7Basse tension§r de GregTech : commencez à construire une usine !%n%nDébloquez l'accès à §bDeep Mob Evolution§r, aux technologies précoces de §bEnderIO§r et au stockage numérique de §bApplied Energistics 2§r.%n%nConstruisez un §3haut fourneau électrique§r pour fondre des matériaux et des alliages avancés.
@@ -5575,13 +5571,3 @@ nomifactory.quest.expert.db.1091.desc=A partir du tier §5EV§r, les §aQuadrupl
 # db 1116 of mode expert
 nomifactory.quest.expert.db.1116.title=Motifs de circuits
 nomifactory.quest.expert.db.1116.desc=Ne créez pas directement des motifs à partir des circuits !%n%nPourquoi ? Eh bien, lorsque vous changerez de niveau de circuit, cela deviendra extrêmement pénible. Utilisez plutôt les §6Circuits universels§r lors de la création de motifs, et créez des motifs reliant vos circuits aux circuits universels.%n%nDe cette façon, lorsque vous changerez de niveau de circuit, il vous suffira de remplacer le motif du circuit par celui du circuit universel !
-
-# db 1117 of mode expert
-
-
-
-# db 1118 of mode expert
-
-
-
-# db 1119 of mode expert
