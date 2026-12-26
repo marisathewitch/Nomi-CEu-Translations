@@ -2496,9 +2496,6 @@ nomifactory.quest.expert.db.35.desc=Un autre alliage.%n%nDans l'Age EV, vous pou
 nomifactory.quest.expert.db.39.title=Conduits d'Items
 nomifactory.quest.expert.db.39.desc=Les Conduits d'Item sont utiles pour transporter des items entre des inventaires sur des distances modérées.%n%nLes fabriquer dans une Machine d'Assemblage en donne deux fois plus que les fabriquer à la main.
 
-# db 40 of mode expert
-
-
 
 # db 41 of mode expert
 nomifactory.quest.expert.db.41.title=Conduits d'Energie en Alliage Energétique
