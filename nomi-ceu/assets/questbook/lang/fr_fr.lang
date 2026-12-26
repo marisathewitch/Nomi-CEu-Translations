@@ -2620,10 +2620,6 @@ nomifactory.quest.expert.db.84.title=Plaquettes de Circuits
 nomifactory.quest.expert.db.84.desc=Les §6Plaquettes de Circuits§r sont des lots de circuits intégrés gravés sur une plaquette de silicium de qualité électronique.%n%nVous aurez besoin de les passer dans la §3Machine de Découpe§r pour les découper en circuits intégrés individuels (appelés matrices).%n%nCeux-ci sont des composants importants et seront utilisés pour faire des Circuits plus avancés.
 
 
-# db 87 of mode expert
-
-
-
 # db 88 of mode expert
 nomifactory.quest.expert.db.88.title=§2Lentilles§r
 nomifactory.quest.expert.db.88.desc=Vous aurez besoin de beaucoup de lentilles différentes§r pour le §3Graver Laser de Précision§r, elles sont toutes fabriquées dans un §2Tour (à métaux)§r.%n%nPour le moment, vous aurez besoin de la §2Lentille en Rubis§r. Bientôt, vous aurez besoin des §2Lentilles en Diamant, Émeraude, Topaze, et en Saphir§r. §2Vous avez le choix entre utiliser un tour MV pour obtenir le lentilles depuis des plaques, ou de tamiser pour une Gemme Exquise et utiliser un tour LV.§r%n%nAlternativement, vous pouvez utiliser de l'§9Acide Sulfurique§r pour créer de la §9Teinture Chimique§r de la couleur demandée, et les utiliser pour fabriquer des §6Lentilles en Verre§r teintes. La Teinture Chimique peut être bouclée indéfiniment.
