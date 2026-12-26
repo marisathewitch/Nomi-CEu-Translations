@@ -3406,9 +3406,6 @@ nomifactory.quest.expert.db.365.desc=Des jambières ultimes, forgées à partir 
 nomifactory.quest.expert.db.368.title=Se Déplacer
 nomifactory.quest.expert.db.368.desc=Vous voudriez peut être §ecourir automatiquement§r, à la place de devoir appuyez sur §eControl + E§r ou §eZ deux fois§r. Pour atteindre ceci, changez la touche de §bCourse§r à la touche §eZ§r. (ou la même touche que celle pour Avancer)%n%nUn §aGrappin§r est aussi très utile dans un environnement urbain, il vous permet de grimper aux bâtiments simplement !%n%nIl existe plein de façon d'améliorer votre Grappin, alors jouez avec.%n%nOuvrez votre inventaire et recherchez le bouton Baubles, cliquez dessus pour dévoiler les slots bauble additionnels et y mettre votre Grappin.%n%nLa touche par défaut est §6C§r, mais, vous pouvez la changer avec celle que vous voulez. Faites juste attention aux §cConflits de Touches§r !
 
-# db 370 of mode expert
-
-
 
 # db 371 of mode expert
 nomifactory.quest.expert.db.371.title=Marteau Mou
