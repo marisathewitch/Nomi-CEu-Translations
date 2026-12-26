@@ -3551,9 +3551,6 @@ nomifactory.quest.expert.db.505.desc=L'§9Ethanol§r est de l'alcool, qui vous p
 nomifactory.quest.expert.db.507.title=§2Chlore§r
 nomifactory.quest.expert.db.507.desc=Vous aurez besoin de §9Chlore§r à partir de maintenant. C'est un ingrédient important dans plein de procédés chimiques, et vous pouvez actuellement en obtenir en électrolysant soit du §6Sel§r soit du §6Sel Gemme§r.%n%nPlus tard, vous pourrez utiliser des §2Plates Formes de Fluides§r ou des Larmes de Ghast pour obtenir de l'§9Eau Salée§r, et l'électrolyser en Chlore. Si vous n'avez pas besoin de l'§9Hydroxyde de Sodium§r, alors centrifuger l'§9Eau Salée§r avant de l'électrolyser pour accélérer le procédé.
 
-# db 508 of mode expert
-
-
 
 # db 509 of mode expert
 nomifactory.quest.expert.db.509.title=§2Câbles sans Pertes§r
