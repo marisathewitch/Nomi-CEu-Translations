@@ -3133,10 +3133,6 @@ nomifactory.quest.expert.db.268.title=Le Troisième Circuit de Tier Cinq
 nomifactory.quest.expert.db.268.desc=Rien de nouveau, utilisez juste des composants de circuits standards pour améliorer des §6Circuits Quantiques§r en un §6Processeur Quantique§r.
 
 
-# db 270 of mode expert
-
-
-
 # db 271 of mode expert
 nomifactory.quest.expert.db.271.title=Stabilisateur de Réacteur
 nomifactory.quest.expert.db.271.desc=Le §6Stabiliseur de Réacteur§r est un composant demandé pour les Micro Mineurs Tier Neuf et Tier Dix, ainsi que pour certaines recettes de fin de jeu.%n%nIl est fabriqué dans un Setup de Fusion au Tier Chaotique, et requière un total ahurissant de §e56 milliards de RF par craft§r. Vous allez avoir besoin de puissant système de génération d'énergie et d'infrastructures de fabrication pour fabriquer ceux-ci.
