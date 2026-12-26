@@ -2539,9 +2539,6 @@ nomifactory.quest.expert.db.54.desc=Quand les §6Yeux de l'Ender§r ne font pas 
 nomifactory.quest.expert.db.55.title=Yttrium
 nomifactory.quest.expert.db.55.desc=Centrifuger des §6Terrez Rares§r vous donnera de l'§6Yttrium§r ainsi que d'autre matériaux utiles.%n%nVu que cette recette à des produits liés à la chance, vous devriez utiliser un §2Centrifuge de haut tier pour augmenter vos chances§r, et §eassurez vous que les spots de sortie ne sont pas remplis, sinon, les items en trop seront annulés§r.
 
-# db 56 of mode expert
-
-
 
 # db 57 of mode expert
 nomifactory.quest.expert.db.57.title=Conduits de Fluides de l'Ender
