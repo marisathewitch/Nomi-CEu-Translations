@@ -2672,9 +2672,6 @@ nomifactory.quest.expert.db.106.desc=Comme le nom l'explique, ce terminal vous p
 nomifactory.quest.expert.db.107.title=Reconstructeur Atomique
 nomifactory.quest.expert.db.107.desc=Le §3Reconstructeru Atomique§r est l'outil de base de §bActually Additions§r, utilisez du Cristal Flux (qui est automatiquement convertis 1:1 avec les RF) pour changer les items en d'autres items.%n%nCettes machine tire un laser en direction de l'avant qui reconstruit les matériaux standards en des variants spéciales.%n%nLa machine elle même vous donnera plus d'instruction pour la configurer.
 
-# db 108 of mode expert
-
-
 
 # db 109 of mode expert
 nomifactory.quest.expert.db.109.title=§2Interfaces ME§r
