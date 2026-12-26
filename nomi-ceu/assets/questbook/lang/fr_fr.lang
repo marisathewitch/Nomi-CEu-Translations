@@ -2844,9 +2844,6 @@ nomifactory.quest.expert.db.170.desc=L'§6Hydroxyde de Sodium§r est un ingrédi
 nomifactory.quest.expert.db.171.title=§2Distillation de l'Air Liquide§r
 nomifactory.quest.expert.db.171.desc=L'§9Air§r peut être envoyée dans un §3Congélateur sous Vide§r pour être Liquéfiée en §9Air Liquide§r.%n%nL'§9Air Liquide§r peut être envoyée dans une §2Tour de Distillation§r pour séparer ses différents constituants.%n%n§2L'air du Nether Liquide et l'Air de L'Ender Liquide donnent différents liquides utiles aussi.§r
 
-# db 172 of mode expert
-
-
 
 # db 173 of mode expert
 nomifactory.quest.expert.db.173.title=§2Azote§r
