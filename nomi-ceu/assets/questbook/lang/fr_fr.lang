@@ -3155,9 +3155,6 @@ nomifactory.quest.expert.db.275.desc=La §6Luminessence§r est utilisé pour ple
 nomifactory.quest.expert.db.279.title=Casser Des Oeufs
 nomifactory.quest.expert.db.279.desc="§6Oeufs de Dragon§r ?" Vous vous demandez sûrement. C'est ça.%n%nLe dernier thème de circuit, les Circuits Humides, vont en demander en grande quantité.%n%nLes Micro Mineurs de Tier Six peuvent vous en donner (asser pour cette quête), mais les Microsoft Mineurs de Tier Sept sont une solution à plus long terme pour votre approvisionnement, car ils donnent aussi des §6Coeurs de Dragon§r.%n%nPlus tard, vous pourrez aussi en obtenir en grande quantité avec les Micro Mineurs de Tier Huit, pendant votre récolte d'§6Eclats de Chaos§r.
 
-# db 280 of mode expert
-
-
 
 # db 282 of mode expert
 nomifactory.quest.expert.db.282.title=Accepteur d'Energie
