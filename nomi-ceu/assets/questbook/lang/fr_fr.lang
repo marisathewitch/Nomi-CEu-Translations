@@ -2563,9 +2563,6 @@ nomifactory.quest.expert.db.63.desc=Le §aCoffre ME§r n'est pas pratique à êt
 nomifactory.quest.expert.db.64.title=Stockage Digital En Dernier
 nomifactory.quest.expert.db.64.desc=§bApplied Energistics§r utilise des §6Cellules de Stockage§r comme principal moyen de stockage des items et fluides.%n%nToutes les cellules de stockage sont limitées a maximum 63 types d'items distincts, avec le premier item de chaque type prenant une partie des octets de la cellule, et les items de types existants prenant une petite partie des octets.%n%nCe qui signifie que si vous voulez maximiser le stockage d'un type d'item, vous devriez formater vos cellules de un §eEtabli à Cellules§r, ce qui fera en sorte que seulement ces items pourront être insérés dans cette cellule.%n%nLa §6Cellule de Stockage ME 1k§r est la cellule la première et la plus petite cellule disponible pour stocker des items. Si vous allez stocker beaucoup d'items différents dans votre réseau, vous aurez besoin de faire un §6Lecteur de Disques ME§r et de le remplir de plusieurs Cellules de Stockage.%n%nLa §6Cellule de stockage ME 4k§r est la prochaine taille. Avec 4 fois plus d'octets, elle stocke beaucoup plus d'items par types, mais elle demande une technologie plus avancée que celle disponible actuellement : les §6Processeurs§r AE, qui sont faits dans un §3Graveur§r.%n%nAppuyez sur §eR§r en passant la souris sur une cellule pour voir son contenu, et shift-clique-droit en tenant une §6Cellule de Stockage§r pour la retransformer en un §6Boitier§r et un §6Composant§r.
 
-# db 65 of mode expert
-
-
 
 # db 66 of mode expert
 
