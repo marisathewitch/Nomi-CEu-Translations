@@ -3123,9 +3123,6 @@ nomifactory.quest.expert.db.263.desc=L'§6Indium§r est un matériaux rare deman
 nomifactory.quest.expert.db.265.title=Unité de Traitement QBit
 nomifactory.quest.expert.db.265.desc=Les §6Processeurs QBit§r sont des Plaquettes de Circuit cruciales pour les §6Circuits Quantiques§r.%n%nIl existe deux méthodes pour les fabriquer :%n%nLa recette la plus simple utilise deux §6Yeux Quantiques§r et deux lingots d'§9Arséniure de Gallium§r fondu pour améliorer une §6Plaquette de Nano Processeur§r. Cette recette est lente et requière beaucoup plus de §9Radon§r par fabrication.%n%nL'autre recette utilise à la place du §6Phosphure d'Indium et de Gallium§r et une toute petite quantité de Radon. Cette recette permet d'éviter la fabrication lente des yeux quantiques, et utilise beaucoup moins de Radon, mais elle requière l'infrastructure pour obtenir de l'§6Indium§r.%n%nLa seconde recette est donc dans l'ensemble plus économique, et vous allez de toute façon avoir besoin d'Indium pour finir le pack alors autant le faire.
 
-# db 266 of mode expert
-
-
 
 # db 267 of mode expert
 nomifactory.quest.expert.db.267.title=§2Radon§r
