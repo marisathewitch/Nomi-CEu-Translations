@@ -3538,9 +3538,6 @@ nomifactory.quest.expert.db.501.desc=Un petit apéritif, avant le plat principal
 nomifactory.quest.expert.db.502.title=Condensateurs
 nomifactory.quest.expert.db.502.desc=Les §6Condensateurs§r sont des composants qui stockent de l'énergie électrique, ce qui est utile pour les circuits.%n%nA ne pas confondre avec les condensateurs de §bEnderIO§r, qui stockent du flux de redstone.
 
-# db 503 of mode expert
-
-
 
 # db 504 of mode expert
 nomifactory.quest.expert.db.504.title=§2Brasseuse§r
