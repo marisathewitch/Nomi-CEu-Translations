@@ -2544,9 +2544,6 @@ nomifactory.quest.expert.db.55.desc=Centrifuger des §6Terrez Rares§r vous donn
 nomifactory.quest.expert.db.57.title=Conduits de Fluides de l'Ender
 nomifactory.quest.expert.db.57.desc=Les §aConduits à Fluides de l'Ender§r sont les moyens de transportation de fluides les plus rapide de §bEnderIO§r.%n%nIls sont plus rapides que les §aConduits à Fluides Pressurisés§r, et comme ils téléportent les fluides au lieu de les faire couler, il est possible d'avoir plusieurs fluides différents dans une seule ligne.%n%nEn plus des §aFiltres§r ils ont aussi plusieurs canaux qui peuvent être utilisés pour diriger les fluides dans les mêmes conduits à différentes destinations.%n%nSi vous ne voulez pas (ou ne piuvez pas) transporter les fluides avec §bAE2§r, ceux-ci sont votre meilleure alternative.
 
-# db 58 of mode expert
-
-
 
 # db 59 of mode expert
 nomifactory.quest.expert.db.59.title=Cuivre... Nickel... Cupronickel ?
