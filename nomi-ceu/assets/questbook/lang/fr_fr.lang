@@ -3445,9 +3445,6 @@ nomifactory.quest.expert.db.392.desc=Bien joué ! Vous avez atteint la fin de la
 nomifactory.quest.expert.db.393.title=Réclamez Vos Chunks et Invitez de Coéquipiers !
 nomifactory.quest.expert.db.393.desc=Vous vous demandez peut être quelles options du chargement de chunks il y a dans ce pack.%n%nOuvrez votre inventaire et regardez au coin haut gauche de votre écran. Cliquez sur l'icone de carte appelée §eChunks Réclamés§r.%n%n§6Cliquez sur un Chunk§r pour le réclamer. Ceci empêchera les explosions de creeper indésirables et empêchera aussi les interactions des autres joueurs dans votre base.%n%n§6Shift cliquez un chunk réclamé§r pour le charger. Ceci fera en sorte que le chunk sera chargé tout le temps, même si vous n'êtes pas là. Alternativement, vous pouvez utilisez les §awards de chargement de chunks§r de §bExtra Utilities§r.%n%n§eSi vous jouez sur un serveur avec des paramètres customisés, demandez au propriétaire du serveur quelles méthodes sont disponibles§r.%n%nPour invitez des joueurs à votre équipe de §bFTB Utils§r, cherchez un bouton correspondant dans le même coin de l'écran. Les équipes partagent les chunks réclamés entre eux. Vous pouvez configurer les permissions des chunks réclamés par votre équipe dans le menu des paramètres.
 
-# db 394 of mode expert
-
-
 
 # db 395 of mode expert
 nomifactory.quest.expert.db.395.title=Placage Lourd d'Eternium Fluxé Quantique
