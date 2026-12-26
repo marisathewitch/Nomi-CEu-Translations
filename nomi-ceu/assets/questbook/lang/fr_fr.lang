@@ -2635,10 +2635,6 @@ nomifactory.quest.expert.db.93.title=Coques de Machine MV
 nomifactory.quest.expert.db.93.desc=Avec les §6Coques de Machines HV§r de fait, vous avez fait le premier pas en direction des machines fonctionnant à l'énergie §eHaut Voltage (HV)§r!%n%nMême si vous pouvez faire ceux-ci dans une table de fabrication avec des §6Plaques de Polyéthylène§r, le §9Polyéthylène§r liquide peut être utilisé pour les fabriquer directement dans une §3machine d'assemblage§r.
 
 
-# db 96 of mode expert
-
-
-
 # db 98 of mode expert
 nomifactory.quest.expert.db.98.title=Acier Inoxydable
 nomifactory.quest.expert.db.98.desc=L'§6Acier Inoxidable§r est le matériaux principal en HV, de la même manière que l'§6Aluminium§r l'était en MV et l'§2Acier§r en LV.%n%nLe §6Manganèse§r vient de l'électrolyse de la §6Tantalite, la §6Pyrolusite§r ou des §6Poudres de Spessartine§r. Vous avez déjà du §6Chrome§r.%n%nMixez les poudres dans un §3Mixeur§r MV et commencez à le traiter dans le §3Haut Fourneau Electrique§r. C'est le bon moment pour réévaluer votre génération d'énergie et votre infrastructure de stockage.%n%nVous aurez besoin d'énergie HV pour cuire ceci, ce que vous pouvez faire avec 2 Trappes d'Energie MV.
