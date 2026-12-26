@@ -3526,10 +3526,6 @@ nomifactory.quest.expert.db.494.title=Terminal de Fluides
 nomifactory.quest.expert.db.494.desc=Ce terminal vous permet d'interagir avec les stockages de fluides sur votre réseau ME, comme les §aDisques de Stockages de Liquides§r.%n%nMettez ou retirez des fluides via ce terminal avec n'importe quel contenant compatible avec les GUI, en cliquant sur un fluide pour le remplir, ou sur un espace vide pour le vider dans le réseau.%n%nC'est une micropièce, vous pouvez donc le placer sur des §6Câbles ME§r (pas des conduits).
 
 
-# db 498 of mode expert
-
-
-
 # db 500 of mode expert
 nomifactory.quest.expert.db.500.title=§2Le Troisième et Dernier Circuit de Tier Trois§r
 nomifactory.quest.expert.db.500.desc=Avec vos nouvelles §2Plaques de Circuits en Epoxy§r, vous §6Nano CPUs§r, et des composants standards, vous pouvez faire le type final de Circuit de Tier Trois : le §6Nanocircuit§r.%n%nComme c'est la meilleure forme de Circuit de Tier Trois, ceux-ci devraient être automatisés et stockés. Comme avec le dernier Circuit de Tier Deux, la variante utilisant le §6Système sur Puce Avancé§r ne sera pas disponible avant longtemps.
