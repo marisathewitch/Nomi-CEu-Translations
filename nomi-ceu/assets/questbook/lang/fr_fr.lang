@@ -2772,9 +2772,6 @@ nomifactory.quest.expert.db.139.desc=La §6Terre Rare§r vient soit de la centri
 nomifactory.quest.expert.db.140.title=Graveur Avancé
 nomifactory.quest.expert.db.140.desc=Les §3Graveurs Avancés§r sont beaucoup plus simple à automatiser, vu que vous pouvez mettre plus d'un item à la fois et vous pouvez bloquer les §aPresses§r en place.%n%nVous pouvez les automatiser avec de modèles de traitement dans un i§anterface ME§r. Il n'éjectent pas les items automatiquement, alors vous allez devoir récupérer les items finis.%n%nCeux-ci peuvent faire toutes les recettes que les §3Graveurs§r peuvent faire.
 
-# db 141 of mode expert
-
-
 
 # db 144 of mode expert
 nomifactory.quest.expert.db.144.title=Yttrium
