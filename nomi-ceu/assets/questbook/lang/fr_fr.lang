@@ -3526,10 +3526,6 @@ nomifactory.quest.expert.db.494.title=Terminal de Fluides
 nomifactory.quest.expert.db.494.desc=Ce terminal vous permet d'interagir avec les stockages de fluides sur votre réseau ME, comme les §aDisques de Stockages de Liquides§r.%n%nMettez ou retirez des fluides via ce terminal avec n'importe quel contenant compatible avec les GUI, en cliquant sur un fluide pour le remplir, ou sur un espace vide pour le vider dans le réseau.%n%nC'est une micropièce, vous pouvez donc le placer sur des §6Câbles ME§r (pas des conduits).
 
 
-# db 496 of mode expert
-
-
-
 # db 497 of mode expert
 
 
