@@ -2737,9 +2737,6 @@ nomifactory.quest.expert.db.124.desc=Le plus grand composant de stockage de flui
 nomifactory.quest.expert.db.125.title=Génération de GP
 nomifactory.quest.expert.db.125.desc=La §6Pierre Brûlée§r est un ingrédient clé dans beaucoup de recettes de Extra Utilities.%n%nA part le Moulin Manuel, il y a beaucoup de façons de générer du GP. Recherchez "Moulin" sur JEI pour la liste des différents moulins.%n%nNotez que les générateurs individuels ont été équilibrés différemment de la manière normale, prenez ça en compte avant de construire 16 Moulins à Eau. C'est une bonne idée d'utiliser plusieurs types de moulins différents, car §bExtra Utilities§r implémente des rendements décroissants pour éviter le spam d'un seul type de Moulin.
 
-# db 126 of mode expert
-
-
 
 # db 129 of mode expert
 nomifactory.quest.expert.db.129.title=§2Emetteur MV§r
