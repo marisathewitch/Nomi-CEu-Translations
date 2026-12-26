@@ -3118,9 +3118,6 @@ nomifactory.quest.expert.db.262.desc=Un ingrédient avancé utilisé pour la §a
 nomifactory.quest.expert.db.263.title=Indium
 nomifactory.quest.expert.db.263.desc=L'§6Indium§r est un matériaux rare demandant un traitement des minerais spéciaux pour être obtenu. Il est utilisé dans le §6Phosphure d'Indium et de Gallium§r (InGaP).%n%nVous aurez besoin de purifier (avec un §3Laveur§r ou un §3Bain Chimique§r) de la §6Galène§r et de la §6Sphalérite§r pour obtenir de la poudre §6Broyée et Purifiée§r. Celle-ci doivent être misent ensemble dans un §3Réacteur Chimique§r avec de l'§9Acide Sulfurique§r, ce qui va vous donner de l'§9Indium Concentré§r.%n%nCeci va devoir réagir avec de l'§6Aluminium§r dans un autre Réacteur Chimique, pour créer de la §6Poudre d'Indium§r, du §2Sulfure d'Aluminium§r et de la §9Solution de Zinc Plomb§r. Les deux derniers peuvent être séparés en divers matériaux utiles.%n%nIl y à une recette alternative avec le §9Circuit Programmé §64§r, qui fait la même recette mais avec de plus grandes quantités et vous permet §2d'éviter de devoir combiner les petites piles en poudres.%n%nL'Indium peut aussi être obtenu dans la Chaîne de traitement du Naquadah en LuV.§r
 
-# db 264 of mode expert
-
-
 
 # db 265 of mode expert
 nomifactory.quest.expert.db.265.title=Unité de Traitement QBit
