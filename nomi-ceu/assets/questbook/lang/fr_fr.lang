@@ -2598,9 +2598,6 @@ nomifactory.quest.expert.db.77.desc=Les §2Gemmes Parfaites§r sont équivalente
 nomifactory.quest.expert.db.78.title=§2Arséniure de Gallium§r
 nomifactory.quest.expert.db.78.desc=§2Les composants de circuits initiaux sont un peut plus difficiles dans CEu, et vous avez besoin d'Arsenic ainsi que de Gallium.§r%n%nPour le §dGallium§r, vous pourrez, du meilleur au pire:%n%n-§3Electrolyser§r de la §aSphalérite§r pour une petite chance d'obtenir de la poudre. Notez que vous perdez en valeur de cuisson.%n%n- Mettre de la §aBauxite Broyée§r dans un §3Bain Chimique§r.Notez que ceci requière du §9Persulfate de Sodium§r.%n%n- En obtenir en sous-produit de traitement du minerais de §aSphalérite§r, dans une §3Centrifuge Thermique§r ou une §3Centrifuge§r.%n%n§2Pour l'Arsenic, vous devez centrifuger de la poudre de Réalgar, ou (avec plus d'efforts) cuire de la Poudre ce Cobaltite dans le EBF, et électrolyser le Trioxyde d'Arsenic résultant.%n%nCombinez les deux dans un Mixeur pour faire de l'Arséniure de Gallium.§r
 
-# db 79 of mode expert
-
-
 
 # db 80 of mode expert
 nomifactory.quest.expert.db.80.title=§2Boules de Silicium§r
