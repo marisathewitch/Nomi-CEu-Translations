@@ -2554,9 +2554,6 @@ nomifactory.quest.expert.db.59.desc=Le nickel viens de plusieurs minerais, comme
 nomifactory.quest.expert.db.61.title=§2Capteur de Gemmes§r
 nomifactory.quest.expert.db.61.desc=Certaines missions de Micro Mineur utilisent un §6Capteur de Gemmes§r pour rechercher des pierres précieuses à la place des minerais.%n%nLes §6Gemmes Parfaites§r peuvent être obtenues de cette façon.
 
-# db 62 of mode expert
-
-
 
 # db 63 of mode expert
 nomifactory.quest.expert.db.63.title=Coffre ME
