@@ -2619,9 +2619,6 @@ nomifactory.quest.expert.db.83.desc=Un §3Graveur Laser de Précision§r est uti
 nomifactory.quest.expert.db.84.title=Plaquettes de Circuits
 nomifactory.quest.expert.db.84.desc=Les §6Plaquettes de Circuits§r sont des lots de circuits intégrés gravés sur une plaquette de silicium de qualité électronique.%n%nVous aurez besoin de les passer dans la §3Machine de Découpe§r pour les découper en circuits intégrés individuels (appelés matrices).%n%nCeux-ci sont des composants importants et seront utilisés pour faire des Circuits plus avancés.
 
-# db 86 of mode expert
-
-
 
 # db 87 of mode expert
 
