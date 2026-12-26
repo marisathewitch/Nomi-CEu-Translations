@@ -2763,9 +2763,6 @@ nomifactory.quest.expert.db.134.desc=De meilleurs substrats. Utiliser du §6Chlo
 nomifactory.quest.expert.db.135.title=§2Le Troisième et Dernier Circuit de Tier Deux§r
 nomifactory.quest.expert.db.135.desc=§2Unique à ce tier de Circuits, ce circuit MV ne demande pas le circuit précédant pour être fabriqué.§r Ceux-ci sont les meilleurs Circuits de Tier Deux que vous pouvez faire, et vous n'allez pas débloquer les meilleures recettes avant longtemps.%n%nVous devriez absolument automatiser la production de ces circuits, et §een garder un stock automatiquement fabriqué§r pour ne pas avoir a attendre et ne pas bloquer vos demandes de fabrication en les faisant à la demande avec AE.
 
-# db 138 of mode expert
-
-
 
 # db 139 of mode expert
 nomifactory.quest.expert.db.139.title=Terre Rare
