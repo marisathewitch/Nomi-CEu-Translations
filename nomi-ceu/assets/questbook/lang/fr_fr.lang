@@ -3105,9 +3105,6 @@ nomifactory.quest.expert.db.258.desc=Le §6Draconium Eveillé§r est un matéria
 nomifactory.quest.expert.db.259.title=§2Boitiers de Machine MV§r
 nomifactory.quest.expert.db.259.desc=Avec votre premier boîtier de machine MV, c'est un bon moment pour vous considérer comme ayant passé le voltage LV.%n%nVous avez peut être remarqué que ces boîtiers peuvent être fabriqués pour moins cher dans une §3Machine d'Assemblage§r, mais vous n'avez peut-être pas encore ce liquide bizarre. Ne vous inquiétez pas, vous allez bientôt pouvoir le produire.%n%n§2Les mécaniques d'overclocking ont changé en CEu. Tout les overclocks multiplient maintenant la vitesse par 2.0x (à la place de la séparation du 2.0/2.8 en CE). Celà signifie que pour économiser de l'énergie, vous devriez construire plus de machines de bas Tier plutôt que d'orverclocker une machine de plus haut tier, surtout pour les procédés passifs.%nDe plus, les recettes ULVne seront pas overclockées en LV. Une recette consommant moins de 8EU/t ne va pas être overclockée du tout dans un machine MV, seulement dans une machine MV, etc.§r
 
-# db 260 of mode expert
-
-
 
 # db 261 of mode expert
 nomifactory.quest.expert.db.261.title=Kit d'Amélioration en Signalum
