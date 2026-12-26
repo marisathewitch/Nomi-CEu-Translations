@@ -3356,10 +3356,6 @@ nomifactory.quest.expert.db.351.title=Le Matériau Ultime
 nomifactory.quest.expert.db.351.desc=Vous n'en avez pas encore besoin, mais vous pouvez le fabriquer maintenant.%n%nC'est un matériau critique pour la fin du jeu.
 
 
-# db 353 of mode expert
-
-
-
 # db 354 of mode expert
 nomifactory.quest.expert.db.354.title=Engrenage Enori Chargé
 nomifactory.quest.expert.db.354.desc=un engrenage forgé à partir de §6Cristal Enori Chargé§r.%n%nFait en solidifiant le fluide.
