@@ -2836,10 +2836,6 @@ nomifactory.quest.expert.db.163.title=Huile de Graines, Huile de Poisson, Huile 
 nomifactory.quest.expert.db.163.desc=Plein de fluides peuvent être utilisés pour faire votre §9Bio Diesel§r, comme l'§9Huile de Graine§r, l'§9Huile de Poisson§r et les différents tiers d'§9Huile de Canola§r.%n%nL'Huile de Poisson et l'Huile de Canola sont probablement les plus simples, mais vous avez le choix.%n%nLe poisson peut être facilement obtenu à partir du §aModèle de Gardien§r de §bDME§r.
 
 
-# db 169 of mode expert
-
-
-
 # db 170 of mode expert
 nomifactory.quest.expert.db.170.title=Hydroxyde de Sodium
 nomifactory.quest.expert.db.170.desc=L'§6Hydroxyde de Sodium§r est un ingrédient du §9Bio Diesel§r et d'autres mélanges.%n%nSa §2seule source§r vient du la séparation de l'§9Eau Salée§r dans un §3Electrolyseur§r - c'est aussi une bonne source de §9Chlorine§r. Vous pouvez obtenir de l'§9Eau Salée§r en mélangeant du §6Sel§r et de l'§9Eau§r (logique), en §2Dissolvant des larmes de Ghast, ou en pompant les veines d'Eau Salée, qui apparaissent seulement dans les océans.§r
