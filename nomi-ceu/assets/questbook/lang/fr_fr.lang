@@ -2422,9 +2422,6 @@ nomifactory.quest.expert.db.6.desc=Avant de Continuer, vous allez devoir obtenir
 nomifactory.quest.expert.db.7.title=§2Câbles
 nomifactory.quest.expert.db.7.desc=Les câbles les plus basiques, comme les §6Cables en Alliage Rouge§r, peuvent être enveloppés dans du caoutchouc a la main.%n%nLes types de câbles plus avancés demandent une §3Machine d'Assemblage§r et du §9Caoutchouc§r liquide, mais vous pouvez le faire a la manière simple pour l'instant.%n%n§6CEu à le style de câbles de GT6 par défaut. §rVous allez devoir utiliser un §aCoupe Fils§r pour connecter chaque coté des câbles à une machine ou a d'autre câbles. Les poser contre une machine ou un autre câble les connectes aussi. Le principe est le même pour les tuyaux de GT, qui ont comme outil la §aClé§r.%nCeci peut vous éviter d'avoir des câbles ou des tuyaux qui vont dans la mauvaise direction. Mais si vous n'aimez pas ceci, désactivez le dans les options de configurations pour "GT6 style de câbles et tuyaux" dans le fichier de configuration de GregTech.%n%nLes câbles de GT supportent maintenant nativement la conversion vers de R ! §r Vous pouvez connecter une machine §dRF§r dans un cable §dEU§r et l'énergie va être convertie. Mais vous ne pouvez pas connecter une source de §dRF§r directement sur un câble §dEU§r.
 
-# db 9 of mode expert
-
-
 
 # db 10 of mode expert
 
