@@ -3568,9 +3568,6 @@ nomifactory.quest.expert.db.511.desc=L'équivalent des §3Réacteurs Chimiques§
 nomifactory.quest.expert.db.512.title=Tranche'et'Epice
 nomifactory.quest.expert.db.512.desc=Le §3Tranche'et'Epice§r est une machine d'§bEnderIO§r.%n%nElle est utilisée pour fabriquer les items en rapport avec les têtes de monstres qui sont des composants pour divers choses.%n%nElle dois être alimentée avec une Hache et des Cisailles, qui seront lentement abimés au fur et a mesure que des items seront fabriqués.
 
-# db 513 of mode expert
-
-
 
 # db 516 of mode expert
 nomifactory.quest.expert.db.516.title=Convoyeur LV
