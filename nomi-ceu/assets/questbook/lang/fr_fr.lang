@@ -3215,10 +3215,6 @@ nomifactory.quest.expert.db.300.title=Châssis de Machine de Thermal
 nomifactory.quest.expert.db.300.desc=Les §6Boitiers d'Appareils de Thermal§r peuvent être améliorés en §6Châssis de Machine§r avec des §6Plaques d'Acier Inoxydable§r.%n%nCes Châssis forment la base des machines plus avancées de §bThermal Expansion§r.
 
 
-# db 304 of mode expert
-
-
-
 # db 305 of mode expert
 nomifactory.quest.expert.db.305.title=Poudre de Blaze
 nomifactory.quest.expert.db.305.desc=Des fragments d'un §6Baton de Blaze§r. Utiliser un §3Macérateur§r double le rendement.
