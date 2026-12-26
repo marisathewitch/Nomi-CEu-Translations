@@ -2659,9 +2659,6 @@ nomifactory.quest.expert.db.102.desc=Les §6Processeurs Logiques§r sont fait d'
 nomifactory.quest.expert.db.103.title=Plaques d'Inscription
 nomifactory.quest.expert.db.103.desc=Les §aPresses§r sont demandées pour les §3Grabeur§r.%n%nSi vous aimez explorer, vous pouvez les trouver dans des météorites avec une §aBoussole à Météorites§r.%n%nSi vous ne voulez pas faire ça, ou vous avez de difficultés à en trouver une, soyez libre de les graver vous même avec un §3Graveur Laser de Précision§r.
 
-# db 104 of mode expert
-
-
 
 # db 105 of mode expert
 nomifactory.quest.expert.db.105.title=Processeur de Calcul
