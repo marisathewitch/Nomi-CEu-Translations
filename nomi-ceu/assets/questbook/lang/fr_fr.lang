@@ -3085,10 +3085,6 @@ nomifactory.quest.expert.db.250.title=Dilithium
 nomifactory.quest.expert.db.250.desc=Les §6Cristaux de Dilithium§r sont utilisées pour alimenter le Réacteur à Distorsion, et sont aussi un élément clé dans plusieurs missions de Micro Mineur.%n%nIls sont fait en cristallisant de la §6Poudre de Dilithium§r avec du §9Deutérium§r dans une §3Autoclave§r.
 
 
-# db 254 of mode expert
-
-
-
 # db 255 of mode expert
 nomifactory.quest.expert.db.255.title=Carbure de Tungstène
 nomifactory.quest.expert.db.255.desc=Un alliage avec de taux égaux de §6Tungstène§r et de §6Poudre de Carbone§r.%n%nLe §6Carbure de Tungstène§r est un matériaux très dense, robuste et résistant à la chaleur utile pour diverses utilisations.
