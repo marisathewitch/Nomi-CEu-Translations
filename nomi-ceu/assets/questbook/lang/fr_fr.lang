@@ -2572,9 +2572,6 @@ nomifactory.quest.expert.db.67.desc=Une paire de §6Condensateurs RF à Double-C
 nomifactory.quest.expert.db.68.title=Obélisque d'Expérience
 nomifactory.quest.expert.db.68.desc=L'§3Obélisque d'Epérience§r est un outil de stockage de masse pour votre expérience sous forme §9d'XP Liquide§r.%n%nDans le GUI, vous pouvez mettre ou retirer des levels comme souhaité, ainsi que configurer les interactions avec les blocks adjacents (comme d'habitude avec les machines d'§bEnderIO§r).%n%nL'XP liquide peut aussi être pompée directement depuis vos automatisations comme les §3Extracteurs§r.
 
-# db 69 of mode expert
-
-
 
 # db 70 of mode expert
 
