@@ -2585,9 +2585,6 @@ nomifactory.quest.expert.db.72.desc=Les §2Machines d'Assemblages arrivent en d�
 nomifactory.quest.expert.db.73.title=Conduit ME
 nomifactory.quest.expert.db.73.desc=Les §6Conduits ME§r ont l'avantage de pouvoir partager l'espace avec les autre types de conduits, mais ils coûtent plus cher a produire, et §cpeuvent parfois avoir des problèmes de connection§r, utilisez les donc sagement et seulement quand requis.%n%nDe plus, ils ne se connecent pas au micropieces de §bApplied Energistics§r comme les §6Interfaces§r ou les §6Emmetteurs de niveau§r de la taille d'une dalle, vous aurez donc besoin des câbles de §6Câbles Fluix§r pour ceux-ci.
 
-# db 74 of mode expert
-
-
 
 # db 75 of mode expert
 
