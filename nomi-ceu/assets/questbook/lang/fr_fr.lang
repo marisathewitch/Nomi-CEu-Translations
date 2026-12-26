@@ -2746,9 +2746,6 @@ nomifactory.quest.expert.db.129.desc=§2Un composant avancé cher utilisé dans 
 nomifactory.quest.expert.db.130.title=Cuivre Recuit
 nomifactory.quest.expert.db.130.desc=Le §6Cuivre Recuit§r est fait §2dans un Four à Arc§r en traitant du §6Cuivre§r avec de l'§9Oxygène§r. Il à moins de perte d'énergie que le Cuivre normal quand il est utilisé comme un câble, et est aussi demandé pour les composants électroniques plus avancés.
 
-# db 131 of mode expert
-
-
 
 # db 132 of mode expert
 nomifactory.quest.expert.db.132.title=§2Le Premier Circuit de Tier Quatre§r
