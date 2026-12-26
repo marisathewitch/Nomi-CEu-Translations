@@ -2457,9 +2457,6 @@ nomifactory.quest.expert.db.20.desc=Les §3Fours en Diamants§r sont les fours l
 nomifactory.quest.expert.db.23.title=Obsidienne
 nomifactory.quest.expert.db.23.desc=Pour faire de §6l'Acier Sombre§r vous allez avoir besoin §6d'Obsidienne§r. Vous avez deux options pour ceci : vous pouvez soit la miner, comme d'habitude, soit simplement fabriquer des conteneurs de fluides contenant de l'§9Eau§r et de la §9Lave§r. C'est très rapide avec des cellules !%n%nUn §3Briseur de Roches HV§r peut créer de l'obsidienne sans dépenser de la§6Lave§r plus tard, et les §6Cristaux du Vide§r peuvent être utilisés comme un substitut moins cher.
 
-# db 24 of mode expert
-
-
 
 # db 25 of mode expert
 nomifactory.quest.expert.db.25.title=Transit Dimensionnel Basé sur un Gâteau
