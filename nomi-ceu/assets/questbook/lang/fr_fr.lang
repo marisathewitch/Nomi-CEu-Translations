@@ -3141,9 +3141,6 @@ nomifactory.quest.expert.db.271.desc=Le §6Stabiliseur de Réacteur§r est un co
 nomifactory.quest.expert.db.272.title=Condensateurs Basiques
 nomifactory.quest.expert.db.272.desc=Le premier tiers de §6Condensateur§r. Ceux-ci (ou leurs meilleures versions) sont requis pour faire fonctionner les machines d'§bEnderIO§r. Ils sont aussi utilisés comme composants dans une variété de recettes.%n%nLes condensateurs de plus haut tier vont augmenter de manière significative la vitesse à laquelle ces machines fonctionnent, ainsi qu'augmenter certaines autre propriétés spécifiques aux machines.
 
-# db 273 of mode expert
-
-
 
 # db 274 of mode expert
 nomifactory.quest.expert.db.274.title=Coeurs de Dragon
