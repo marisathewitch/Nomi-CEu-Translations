@@ -3436,9 +3436,6 @@ nomifactory.quest.expert.db.389.desc=C'est la plus grande Table de Fabrication E
 nomifactory.quest.expert.db.390.title=Infuseur Energétique
 nomifactory.quest.expert.db.390.desc=Infuse les choses avec de léenergie RF.%n%nCIl peut être utile pour chargé les appareils alimentés avec des RF, mais peut aussi charger du §6Pytho-Gro Riche§r et §6Pytho-Gro Fluxé§r, et charger les §6Cristaux de Quartz Certus§r en §5Cristaux de Quartz Certus Chargés§r.
 
-# db 391 of mode expert
-
-
 
 # db 392 of mode expert
 nomifactory.quest.expert.db.392.title=Circuit...s UHV ?
