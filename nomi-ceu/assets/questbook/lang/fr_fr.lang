@@ -2573,10 +2573,6 @@ nomifactory.quest.expert.db.68.title=Obélisque d'Expérience
 nomifactory.quest.expert.db.68.desc=L'§3Obélisque d'Epérience§r est un outil de stockage de masse pour votre expérience sous forme §9d'XP Liquide§r.%n%nDans le GUI, vous pouvez mettre ou retirer des levels comme souhaité, ainsi que configurer les interactions avec les blocks adjacents (comme d'habitude avec les machines d'§bEnderIO§r).%n%nL'XP liquide peut aussi être pompée directement depuis vos automatisations comme les §3Extracteurs§r.
 
 
-# db 70 of mode expert
-
-
-
 # db 71 of mode expert
 nomifactory.quest.expert.db.71.title=Electrolyseur MV
 nomifactory.quest.expert.db.71.desc=Un §3Electrolyseur MV§r vous permet de faire les recettes qui demandent jusqu'à 128 EU/t, et vous pouvez optionnellement overclocler les recettes qui demandent au maximum 32 EU/t.%n%nCe qui veut dire que vous pouvez séparer plus de choses différentes pour des produits utiles.
