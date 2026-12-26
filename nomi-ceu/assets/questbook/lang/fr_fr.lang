@@ -2408,9 +2408,6 @@ nomifactory.quest.normal.db.1100.desc=Ne créez pas directement des motifs à pa
 nomifactory.quest.expert.db.0.title=Chargement de Quartz
 nomifactory.quest.expert.db.0.desc=Cet appareil a pour principale fonction de transformer le §6Quartz Certus§r en §6Cristaux de quartz Certus chargés§r.%n%nIl peut être alimenté en RF via des conduits d'énergie ou utiliser l'énergie AE provenant d'un réseau via des conduits ME ou des câbles.%n%nIl accepte l'alimentation par deux côtés. Quels sont ces deux côtés ? C'est assez facile à deviner.%n%n%n%n%n%n%n%n%nBon, d'accord. Il s'agit du haut et du bas.
 
-# db 1 of mode expert
-
-
 
 # db 2 of mode expert
 nomifactory.quest.expert.db.2.title=Machine de mise en conserve et autres objets divers
