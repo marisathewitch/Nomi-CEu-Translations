@@ -3637,9 +3637,6 @@ nomifactory.quest.expert.db.534.desc=Avec de l'§6Enderium§r, vous pouvez assem
 nomifactory.quest.expert.db.535.title=§2Les Premiers Circuits de Tier Huit§r
 nomifactory.quest.expert.db.535.desc=L'§6Unité Centrale de Processeurs Cristallins§r est le premier circuit de Tier Huit.%n%nC'est le premier tier de circuit qui doit être §2rechercjé§r dans la §3Station de Recherche§r.%n%nEn plus des choses que vous savez déjà fabriquer, il a besoin de §6Cadres en HSS-E§r.%n%nCeux-ci sont requis pour fabriquer l'§3Assembleur de Circuits ZPM§r. Comme d'habitude, ceux-ci sont extrêmement cher : investissez dans le prochain thème de circuits au lieu d'essayer de les produire en grande quantité.
 
-# db 536 of mode expert
-
-
 
 # db 537 of mode expert
 nomifactory.quest.expert.db.537.title=§2Milieu de Croissance Sterilisé§r
